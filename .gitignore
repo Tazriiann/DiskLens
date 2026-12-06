@@ -1,0 +1,24 @@
+# DiskLens — build outputs and local files. Source code and docs only.
+# (The compiled exe ships via GitHub Releases, not the repo.)
+
+# Built executable and Windows build artefacts
+*.exe
+*.obj
+*.res
+*.lib
+*.exp
+*.ilk
+*.pdb
+*.manifest
+
+# Zig build cache / outputs
+zig-out/
+.zig-cache/
+
+# Editor / OS leftovers
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
